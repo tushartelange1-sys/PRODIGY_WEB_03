@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic‑Tac‑Toe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Tic‑Tac‑Toe</h1>
+
+    <div class="controls">
+      <label>
+        Mode:
+        <select id="mode">
+          <option value="pvp">2 Players</option>
+          <option value="pvc">Play vs AI</option>
+        </select>
+      </label>
+      <button id="newBtn">New Game</button>
+    </div>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="tic tac toe board"></div>
+    </section>
+
+    <div class="status" id="status">Click "New Game" to start</div>
+
+    <footer class="credits">
+      Built with HTML, CSS & JavaScript — includes an unbeatable Minimax AI when playing vs computer.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
